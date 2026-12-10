@@ -32,5 +32,27 @@
       "retargeting guide",
       "ad copywriting tips"
     ]
+  },
+  {
+    "slug": "content-marketing",
+    "name": "Content Marketing",
+    "keywords": [
+      "content marketing strategy",
+      "blogging for business",
+      "content calendar guide",
+      "seo content writing",
+      "repurposing content guide"
+    ]
+  },
+  {
+    "slug": "analytics-guides",
+    "name": "Analytics Guides",
+    "keywords": [
+      "marketing analytics basics",
+      "google analytics guide",
+      "conversion tracking guide",
+      "email metrics guide",
+      "marketing dashboard setup"
+    ]
   }
 ]

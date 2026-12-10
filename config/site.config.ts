@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'ad-strategies',
       description: 'Ad Strategies articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Content Marketing',
+      slug: 'content-marketing',
+      description: 'Content Marketing articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Analytics Guides',
+      slug: 'analytics-guides',
+      description: 'Analytics Guides articles and buying advice',
+    },
   ],
 };
 
