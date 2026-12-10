@@ -1,36 +1,38 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "best-email-marketing-tools-2026",
+    "title": "Best Email Marketing Tools Compared: 2026",
+    "date": "2026-12-08",
+    "category": "tool-reviews",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "email marketing",
+      "tools",
+      "comparison",
+      "marketing"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "Mercadeo Empresario Team",
+    "featuredImage": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxtYXJrZXRpbmclMjBzdHJhdGVneSUyMG1lZXRpbmd8ZW58MHwwfHx8MTc5NjkxNzQxOHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The email tool decision for small teams: deliverability records, automation depth, pricing-per-contact reality and the switching costs nobody mentions until it's too late.",
+    "content": "# Best Email Marketing Tools Compared: 2026\n\nEmail still returns more per pound than any channel — and the tool you choose quietly determines your deliverability ceiling. Here's the honest 2026 field.\n\n## The Real Decision Criteria\n\nForget feature checklists. Four factors decide:\n\n1. **Deliverability record.** Shared platforms inherit each other's spam reputations. The big names police their senders hard — that discipline is why your mail arrives.\n2. **Automation that matches your funnel.** Welcome sequences everyone has; branching behaviour triggers are where tools separate.\n3. **Pricing per contact, at *your* list size** — the charts diverge sharply past 10k\n4. **Exit costs.** Export your list, sure — but automations and templates rarely travel.\n\n## The Field\n\n| Tool | Sweet spot | Watch out for |\n|---|---|---|\n| Mailchimp | Brand-name ease, e-commerce ties | Price ramps steeply with list size |\n| MailerLite | Small teams, beautiful simplicity | Automation depth caps out |\n| ConvertKit (Kit) | Creators, paid newsletters | Fewer e-commerce hooks |\n| Brevo | Generous free tier, SMS add-on | Interface requires patience |\n| Klaviyo | Serious e-commerce | Cost at scale, and it *knows* |\n\n**For a first list under 1,000:** MailerLite — free tier, clean editor, automations good enough to learn on.\n\n**For e-commerce:** Klaviyo's revenue attribution and behavioural flows pay for themselves — but check the price at your list size *at 20k*, not today.\n\n**For creators building an audience:** Kit's subscriber-tagging model was built for exactly the creator funnel.\n\n## The Setup That Beats Any Tool Choice\n\nBefore comparing vendors, spend an afternoon on **authentication** (SPF, DKIM, DMARC on your sending domain). A perfectly-configured cheap tool out-delivers a neglected expensive one every single time — and deliverability is the entire game in 2026's inbox environment.\n\n## The Switching-Cost Reality\n\nYou'll pick \"the wrong tool\" at some point — everyone does, at the free tier, while the stakes are low. That's fine. The mistake that costs money is staying married to a tool for three years because your automations live in it. Rebuild in a week while the list is small; don't wait until it isn't.\n\n## Verdict\n\nStart on MailerLite or the free tier of your e-commerce platform's native tool. Graduate to Klaviyo the month e-commerce revenue justifies it. And whatever the badge on the login page: authenticate the domain, clean the list quarterly, and write emails worth opening — the tool has never once been the bottleneck.\n\n---\n\n*Cover photo: Photo by Dylan Gillis on Unsplash*",
+    "rating": 4.4,
+    "price": "free–£79/mo",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "small-business-seo-plan-diy",
+    "title": "A Small Business SEO Plan You Can Run Yourself",
+    "date": "2026-12-09",
+    "category": "marketing-guides",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "seo",
+      "small business",
+      "guide",
+      "local"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "Mercadeo Empresario Team",
+    "featuredImage": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxtYXJrZXRpbmclMjBzdHJhdGVneSUyMG1lZXRpbmd8ZW58MHwwfHx8MTc5NjkxNzQxOHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The complete DIY SEO quarter for a small business: one page to fix, one keyword cluster to win, one content habit to build — in about four hours a month.",
+    "content": "# A Small Business SEO Plan You Can Run Yourself\n\nYou don't need an agency retainer — you need one quarter, four hours a month, and a plan that ignores everything except what moves local/small-business rankings. This is that plan.\n\n## Month 1: Fix the Foundation (4 hours)\n\n**The Google Business Profile is half the game.** Claim it, complete every field, add ten real photos, and post something — anything — monthly. For local intent searches (\"plumber near me\"), this single profile outweighs your entire website.\n\n**The homepage is the other half.** One afternoon:\n\n- Title tag: `[What you do] in [Where you do it]` — e.g. \"Bespoke Kitchens in South Manchester\". Not your business name; that's what the logo's for.\n- One page, one clear promise: what you do, for whom, where, with a quote button visible without scrolling\n- Real phone number and address, marked up simply, matching your Business Profile exactly\n\n**Consistency check:** same name, address and phone on your social profiles and any directories. Mismatched details quietly bleed local rankings.\n\n## Month 2: Win One Cluster (4 hours)\n\nPick five questions your customers *actually ask* — the ones you answer on the phone every week. \"How much does X cost?\", \"How long does X take?\", \"Is X worth it?\"\n\nWrite five honest pages, 600–900 words each, each answering one question completely. This is not keyword stuffing; it's writing down the answers you already give verbally. These pages become your best-performing content within weeks, because they're the only ones answering them in your town.\n\n## Month 3: The Compounding Habit (2 hours/month, forever)\n\n- **Reviews:** ask every happy customer, in the follow-up message, with the direct review link. Ten reviews with responses is a moat most competitors never dig.\n- **One page a month** answering a new real customer question\n- **Check Search Console monthly** for queries where you appear on page two — those pages get a refresh and a nudge\n\n## What You're Deliberately NOT Doing\n\nChasing backlinks, technical audits, AI content farms, or the 37-step checklists. For a small business in a geographic niche, proximity + profile + honest answers to real questions is 90% of the achievable result. The other 10% costs more than it returns until the basics are saturated.\n\nRun the quarter. Then decide if you still need an agency — you may find you've already outrun yours.\n\n---\n\n*Cover photo: Photo by Campaign Creators on Unsplash*",
     "pinned": false
   }
 ]
