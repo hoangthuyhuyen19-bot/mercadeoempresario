@@ -6,7 +6,7 @@ category: "content-marketing"
 author: "Mercadeo Empresario Team"
 date: "2026-12-01"
 tags: ["content", "strategy", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxjb250ZW50JTIwd3JpdGluZyUyMGJsb2d8ZW58MHwwfHx8MTc5NjkyMTkxMnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/content-marketing/seed_86d770c28d.jpg"
 ---
 
 # Content Marketing: The Beginner's Framework

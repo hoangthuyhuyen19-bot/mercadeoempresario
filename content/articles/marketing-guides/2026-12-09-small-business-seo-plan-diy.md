@@ -6,7 +6,7 @@ category: "marketing-guides"
 author: "Mercadeo Empresario Team"
 date: "2026-12-09"
 tags: ["seo", "small business", "guide", "local"]
-featuredImage: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxtYXJrZXRpbmclMjBzdHJhdGVneSUyMG1lZXRpbmd8ZW58MHwwfHx8MTc5NjkxNzQxOHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/marketing-guides/seed_f2f9125622.jpg"
 ---
 
 # A Small Business SEO Plan You Can Run Yourself

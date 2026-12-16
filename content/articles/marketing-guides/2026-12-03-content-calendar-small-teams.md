@@ -6,7 +6,7 @@ category: "marketing-guides"
 author: "Mercadeo Empresario Team"
 date: "2026-12-03"
 tags: ["content", "calendar", "workflow", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxtYXJrZXRpbmclMjBhbmFseXRpY3N8ZW58MHwwfHx8MTc5NjkxOTEyMHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/marketing-guides/seed_7b41ecc221.jpg"
 ---
 
 # The Content Calendar That Small Teams Actually Keep

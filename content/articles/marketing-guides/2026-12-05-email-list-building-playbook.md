@@ -6,7 +6,7 @@ category: "marketing-guides"
 author: "Mercadeo Empresario Team"
 date: "2026-12-05"
 tags: ["email", "list building", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxtYXJrZXRpbmclMjBhbmFseXRpY3N8ZW58MHwwfHx8MTc5NjkxOTEyMHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/marketing-guides/seed_27b067f60d.jpg"
 ---
 
 # Email List Building: The Non-Spammy Playbook

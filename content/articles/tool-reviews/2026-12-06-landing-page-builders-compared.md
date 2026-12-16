@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["landing pages", "tools", "conversion", "review"]
 rating: 4.2
 price: "£0-40/mo"
-featuredImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxtYXJrZXRpbmclMjBhbmFseXRpY3N8ZW58MHwwfHx8MTc5NjkxOTEyMHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/tool-reviews/seed_2ca63e0eb7.jpg"
 ---
 
 # Landing Page Builders Compared: For Real Campaigns

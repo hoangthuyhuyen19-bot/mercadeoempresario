@@ -6,7 +6,7 @@ category: "analytics-guides"
 author: "Mercadeo Empresario Team"
 date: "2026-12-02"
 tags: ["analytics", "metrics", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxjb250ZW50JTIwd3JpdGluZyUyMGJsb2d8ZW58MHwwfHx8MTc5NjkyMTkxMnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/analytics-guides/seed_d011363710.jpg"
 ---
 
 # Marketing Analytics: The Five Numbers That Matter

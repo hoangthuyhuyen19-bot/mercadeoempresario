@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["email marketing", "tools", "comparison", "marketing"]
 rating: 4.4
 price: "free–£79/mo"
-featuredImage: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxtYXJrZXRpbmclMjBzdHJhdGVneSUyMG1lZXRpbmd8ZW58MHwwfHx8MTc5NjkxNzQxOHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/tool-reviews/seed_c95523ab96.jpg"
 pinned: true
 ---
 
