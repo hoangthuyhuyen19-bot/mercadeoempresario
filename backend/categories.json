@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "tool-reviews",
-    "name": "Marketing Tool Reviews",
-    "keywords": [
-      "best email marketing tools",
-      "marketing automation comparison",
-      "landing page builder review",
-      "seo tool comparison",
-      "crm for small business",
-      "analytics tools compared"
-    ]
-  },
-  {
-    "slug": "marketing-guides",
-    "name": "Marketing Guides",
-    "keywords": [
-      "digital marketing strategy",
-      "small business marketing guide",
-      "content marketing guide",
-      "email marketing guide",
-      "marketing budget guide"
-    ]
-  },
-  {
-    "slug": "ad-strategies",
-    "name": "Ad Strategies",
-    "keywords": [
-      "google ads guide",
-      "facebook ads strategy",
-      "ppc budget tips",
-      "retargeting guide",
-      "ad copywriting tips"
-    ]
-  },
-  {
-    "slug": "content-marketing",
-    "name": "Content Marketing",
-    "keywords": [
-      "content marketing strategy",
-      "blogging for business",
-      "content calendar guide",
-      "seo content writing",
-      "repurposing content guide"
-    ]
-  },
-  {
-    "slug": "analytics-guides",
-    "name": "Analytics Guides",
-    "keywords": [
-      "marketing analytics basics",
-      "google analytics guide",
-      "conversion tracking guide",
-      "email metrics guide",
-      "marketing dashboard setup"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "marketing tools and growth software",
+  "rss_sources": [
+    "https://www.searchenginejournal.com/feed/",
+    "https://ahrefs.com/blog/feed/",
+    "https://neilpatel.com/blog/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "tool-reviews",
+      "name": "Tool Reviews",
+      "keywords": [
+        "marketing tool honest review",
+        "email tool review",
+        "automation tool review",
+        "analytics tool review",
+        "tool worth the subscription"
+      ]
+    },
+    {
+      "slug": "tool-comparisons",
+      "name": "Tool Comparisons",
+      "keywords": [
+        "mailchimp vs competitors",
+        "hubspot vs alternatives",
+        "best crm for marketing compared",
+        "free vs paid marketing tools",
+        "marketing stack comparison"
+      ]
+    },
+    {
+      "slug": "marketing-guides",
+      "name": "Marketing Guides",
+      "keywords": [
+        "small business marketing guide",
+        "email marketing guide",
+        "funnel guide",
+        "retention marketing guide",
+        "marketing budget guide"
+      ]
+    },
+    {
+      "slug": "analytics-guides",
+      "name": "Analytics Guides",
+      "keywords": [
+        "analytics setup guide",
+        "attribution guide",
+        "dashboard guide",
+        "conversion tracking guide",
+        "ga alternative guide"
+      ]
+    },
+    {
+      "slug": "best-marketing-picks",
+      "name": "Best Value Picks",
+      "keywords": [
+        "best budget marketing tools",
+        "best free marketing tools",
+        "best value marketing stack",
+        "best tools for solo marketers",
+        "best marketing picks by stage"
+      ]
+    }
+  ]
+}

@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["tool","review"],
-    guides: ["marketing","guide","ad-strategies"],
+    destinations: ["tool-review","comparison","best-marketing"],
+    guides: ["guide","analytics","marketing"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Marketing Tools & Growth Guides',
-    heroFallbackDescription: 'Tool reviews and growth tactics for small marketing teams.',
-    heroCtaText: 'Read More',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from Mercadeo Empresario.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Growth',
-    featuredTitle: 'What’s Working Now',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Stack',
-    destinationsTitle: 'Marketing Tool Reviews',
-    destinationsSubtitle: 'The software behind good campaigns',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Tool Comparisons tested side by side, priced honestly',
 
-    guidesEyebrow: 'Playbook',
-    guidesTitle: 'Marketing Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Marketing Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Drafting The Campaign',
-    emptyStateDescription: 'New marketing guides and tool reviews are loading.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Grow Without Guessing',
-    newsletterDescription: 'Tool reviews and tactics for small teams',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

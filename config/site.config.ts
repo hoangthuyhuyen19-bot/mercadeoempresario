@@ -16,37 +16,36 @@ export const siteConfig: SiteConfig = {
   categories: [
     {
       id: 'category-1',
-      name: 'Marketing Tool Reviews',
+      name: 'Tool Reviews',
       slug: 'tool-reviews',
-      description: 'Marketing Tool Reviews articles and buying advice',
+      description: 'Marketing tools reviewed against their price tag',
     },
     {
       id: 'category-2',
-      name: 'Marketing Guides',
-      slug: 'marketing-guides',
-      description: 'Marketing Guides articles and buying advice',
+      name: 'Tool Comparisons',
+      slug: 'tool-comparisons',
+      description: 'Marketing stacks compared feature by feature',
     },
     {
       id: 'category-3',
-      name: 'Ad Strategies',
-      slug: 'ad-strategies',
-      description: 'Ad Strategies articles and buying advice',
+      name: 'Marketing Guides',
+      slug: 'marketing-guides',
+      description: 'Growth tactics that still work',
     },
     {
       id: 'category-4',
-      name: 'Content Marketing',
-      slug: 'content-marketing',
-      description: 'Content Marketing articles and buying advice',
+      name: 'Analytics Guides',
+      slug: 'analytics-guides',
+      description: 'Measurement without the vanity metrics',
     },
     {
       id: 'category-5',
-      name: 'Analytics Guides',
-      slug: 'analytics-guides',
-      description: 'Analytics Guides articles and buying advice',
+      name: 'Best Value Picks',
+      slug: 'best-marketing-picks',
+      description: 'The marketing tools worth paying for',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {
