@@ -1,7 +1,7 @@
 ---
 title: "Content Marketing: The Beginner's Framework"
 slug: "content-marketing-beginners-framework"
-excerpt: "Content marketing without the strategy theatre: the four-step framework (question, answer, capture, repeat) that turns publishing into pipeline for a small business."
+excerpt: "Content marketing without the strategy theatre: the four-step framework (question, answer, capture, repeat that turns publishing into pipeline for a small business."
 category: best-marketing-picks
 author: "Mercadeo Empresario Team"
 date: "2026-10-30"

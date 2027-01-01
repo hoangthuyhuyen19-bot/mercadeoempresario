@@ -1,5 +1,5 @@
 ---
-title: "Best Email Marketing Tools Compared: 2025"
+title: "Best Email Marketing Tools Compared"
 slug: "best-email-marketing-tools-2026"
 excerpt: "The email tool decision for small teams: deliverability records, automation depth, pricing-per-contact reality and the switching costs nobody mentions until it's too late."
 category: "tool-reviews"
